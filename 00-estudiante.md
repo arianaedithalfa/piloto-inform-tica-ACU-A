@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:*Acuña Edith Ariana*
+- **Tecnicatura:** (Marketing Digital)
+- **Cohorte / turno:*Noche*
+- **Fecha:*14/12/2026*
